@@ -23,8 +23,8 @@ repository               : "RiccardoBonacc1/RiccardoBonacc1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : "bio_photo.jpg"
+  name             : "Riccardo Bonacci"
   pronouns         : # example: "she/her"  
   bio              : "Short biography for the left-hand sidebar"
   location         : "Earth"
